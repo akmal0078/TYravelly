@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travelly — Responsive Travel Website (HTML/CSS/JS)</title>
+  <meta name="description" content="A responsive travel landing page built with plain HTML, CSS and JavaScript." />
+  <link rel="stylesheet" href="style.css">
+  <style>
+   
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">T</div>
+      <div>
+        <div class="name">Travelly</div>
+        <div class="muted" style="font-size:12px">Explore the world</div>
+      </div>
+    </div>
+
+    <nav class="links" aria-label="Main menu">
+      <a href="#features">Features</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#book">Book Now</a>
+    </nav>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" style="display:none;border-top:1px solid rgba(15,23,42,0.04);background:white">
+    <div class="container" style="padding-top:12px;padding-bottom:12px;display:flex;flex-direction:column;gap:8px">
+      <a href="#features">Features</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#book">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Discover beautiful destinations
+        <br>Plan your perfect trip with Travelly</h1>
+      <p class="muted">Responsive travel website example — pure HTML, CSS, and JavaScript. Includes carousel, counters and a contact form.</p>
+
+      <div class="hero-ctas">
+        <a class="btn" href="#destinations">Explore</a>
+        <a href="#contact" style="padding:10px 14px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);text-decoration:none">Contact Us</a>
+      </div>
+
+      <div class="stats" aria-hidden="true">
+        <div class="stat"><div style="font-weight:800;font-size:20px" data-count="120">0</div><div class="muted" style="font-size:13px">Destinations</div></div>
+        <div class="stat"><div style="font-weight:800;font-size:20px" data-count="5000">0</div><div class="muted" style="font-size:13px">Happy Travelers</div></div>
+        <div class="stat"><div style="font-weight:800;font-size:20px" data-count="15">0</div><div class="muted" style="font-size:13px">Years</div></div>
+      </div>
+    </div>
+
+ <div class="hero-right">
+  <div class="media">
+    <!-- 🔥 Autoplay + muted YouTube video -->
+    <iframe 
+      src="https://www.youtube.com/embed/linlz7-Pnvw?autoplay=1&mute=1"
+      title="Tour Video"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="section-title">
+      <div>
+        <h2>Why Travelly?</h2>
+        <p class="muted">Everything you need to start exploring — responsive layout, simple booking, and curated destinations.</p>
+      </div>
+      <div class="muted">Simple • Fast • Reliable</div>
+    </div>
+
+    <div class="grid-3" style="margin-top:18px">
+      <div class="card">
+        <h3>Easy Booking</h3>
+        <p class="muted">Select your destination and book in a few clicks. Simple forms and fast confirmation.</p>
+      </div>
+      <div class="card">
+        <h3>Curated Trips</h3>
+        <p class="muted">Hand-picked destinations and experiences for every traveler.</p>
+      </div>
+      <div class="card">
+        <h3>24/7 Support</h3>
+        <p class="muted">We're here to help before, during, and after your trip.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS / CAROUSEL -->
+  <section id="destinations">
+    <div class="section-title">
+      <div>
+        <h2>Popular Destinations</h2>
+        <p class="muted">Swipe or use arrows to browse featured places.</p>
+      </div>
+      <div>
+        <button id="prev" class="cbtn" aria-label="Previous">◀</button>
+        <button id="next" class="cbtn" aria-label="Next">▶</button>
+      </div>
+    </div>
+
+    <div class="carousel" style="margin-top:16px">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-item">
+          <div class="card" style="display:flex;gap:12px;align-items:center">
+            <img src="https://picsum.photos/id/1018/900/500" alt="destination" style="width:40%;border-radius:10px;object-fit:cover;max-height:200px">
+            <div>
+              <h3>Maldives Escape</h3>
+              <p class="muted">Crystal clear water, white sand beaches — a paradise getaway.</p>
+              <div style="margin-top:8px"><a class="btn" href="#book">Book Now</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card" style="display:flex;gap:12px;align-items:center">
+            <img src="https://picsum.photos/id/1015/900/500" alt="destination" style="width:40%;border-radius:10px;object-fit:cover;max-height:200px">
+            <div>
+              <h3>Swiss Alps</h3>
+              <p class="muted">Scenic mountains, skiing and cozy chalets for a winter wonderland.</p>
+              <div style="margin-top:8px"><a class="btn" href="#book">Book Now</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card" style="display:flex;gap:12px;align-items:center">
+            <img src="https://picsum.photos/id/1011/900/500" alt="destination" style="width:40%;border-radius:10px;object-fit:cover;max-height:200px">
+            <div>
+              <h3>Bali Retreat</h3>
+              <p class="muted">Lush landscapes, culture, and beaches — a tropical favorite.</p>
+              <div style="margin-top:8px"><a class="btn" href="#book">Book Now</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-title">
+      <div>
+        <h2>What Travelers Say</h2>
+        <p class="muted">Real feedback from real adventures.</p>
+      </div>
+    </div>
+
+    <div class="testi" style="margin-top:18px">
+      <div class="card">
+        <p>"Amazing service — the booking was smooth and the local guide was excellent. Highly recommend!"</p>
+        <div style="margin-top:12px;font-weight:700">— Ayesha</div>
+        <div class="muted" style="font-size:13px">Lahore, Pakistan</div>
+      </div>
+
+      <div class="card">
+        <p>"Trip exceeded expectations. Beautiful stays and well-planned itinerary."</p>
+        <div style="margin-top:12px;font-weight:700">— Omar</div>
+        <div class="muted" style="font-size:13px">Karachi, Pakistan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-title">
+      <div>
+        <h2>Get in touch</h2>
+        <p class="muted">Have questions? Send us a message and we'll get back quickly.</p>
+      </div>
+    </div>
+
+    <div class="contact-card" style="margin-top:18px">
+      <div>
+        <div class="card">
+          <h3>Contact Info</h3>
+          <p class="muted" style="margin-top:8px">Email: support@travelly.example<br>Phone: +92 300 1234567</p>
+          <div style="margin-top:12px"><a class="btn" href="mailto:support@travelly.example">Email Us</a></div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <h4>Office</h4>
+          <p class="muted">123 Travelly St, City, Country</p>
+        </div>
+      </div>
+
+      <form class="card form" id="contactForm" novalidate>
+        <input type="text" id="name" placeholder="Your name" required />
+        <input type="email" id="email" placeholder="Email address" required />
+        <textarea id="message" placeholder="Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+        <div id="formMsg" class="muted" style="font-size:13px;margin-top:8px;display:none"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+    <div>© <span id="year"></span> Travelly — Made By Akmal Shahzad</div>
+    <div class="muted">Travel - Agency </div>
+  </div>
+</footer>
+
+<script src="script.js">
+  
+</script>
+
+</body>
+</html>
